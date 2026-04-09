@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/e23e95d1-f825-440f-95e2-226f3
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+题目线上演示请看：https://math.simawt.cn/feima-roc/
